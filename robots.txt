@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://morganadartiballe.com/sitemap.xml
