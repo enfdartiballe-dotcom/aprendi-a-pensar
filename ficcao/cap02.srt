@@ -1,107 +1,115 @@
 1
-00:00:00,000 --> 00:00:03,798
+00:00:00,000 --> 00:00:03,755
 Hipofenia do Amor. Capítulo dois: Os sinais voltam.
 
 2
-00:00:03,798 --> 00:00:10,277
+00:00:03,755 --> 00:00:10,160
 Sinal, substantivo masculino: aquilo que aponta para outra coisa sem ser a outra coisa.
 
 3
-00:00:10,277 --> 00:00:16,160
-No começo, era só um de cada vez. E um de cada vez cabe em qualquer explicação.
+00:00:10,160 --> 00:00:18,046
+Terça, hora do almoço, asfalto soltando calor pela sola do sapato. O sinal abriu, o povo atravessou. Elisa ficou.
 
 4
-00:00:16,160 --> 00:00:22,867
-Foi numa rua comum, no meio de um dia comum. O sinal abriu, o povo atravessou. Elisa ficou.
+00:00:18,046 --> 00:00:19,721
+Eu sei. Espera um pouco.
 
 5
-00:00:22,867 --> 00:00:24,046
-Espera um pouco.
+00:00:19,721 --> 00:00:29,142
+Era uma ave cortando o céu por cima dos fios, fazendo uma curva que ela conhecia. Patrícia atravessou de volta, xingando um motoqueiro.
 
 6
-00:00:24,046 --> 00:00:31,785
-Não era medo de carro. Era uma ave, cortando o céu por cima dos fios, fazendo uma curva que ela conhecia.
+00:00:29,142 --> 00:00:31,026
+Vi um passarinho, Patrícia.
 
 7
-00:00:31,785 --> 00:00:36,281
-Pronto. Agora eu paro no meio da rua por causa de passarinho.
+00:00:31,026 --> 00:00:39,400
+Patrícia tirou uma banana quente da bolsa como quem tira prova de um crime. O dia seguiu. A curva ficou andando com ela.
 
 8
-00:00:36,281 --> 00:00:41,440
-Cansaço, calor, cabeça cheia. Ela aceitou a explicação e seguiu o dia.
+00:00:39,400 --> 00:00:52,613
+Dias depois, na fila do banco, um trecho de música escapou da porta de uma loja, bem na hora de uma pergunta que ela não tinha dito em voz alta. Elisa saiu da fila. Perdeu o lugar.
 
 9
-00:00:41,440 --> 00:00:45,534
-Dias depois, outra rua. Outra ave. A mesma curva.
+00:00:52,613 --> 00:00:57,532
+Pronto. Agora eu perco lugar em fila por causa de trecho de música.
 
 10
-00:00:45,534 --> 00:00:47,706
-Nada. O céu. Normalíssimo.
+00:00:57,532 --> 00:01:07,368
+No ponto de ônibus, nuvem cortada por baixo. A velha do guarda-chuva garantiu que ia chover. Não choveu. O som do motor chegou depois.
 
 11
-00:00:47,706 --> 00:00:58,650
-O céu estava normal, a rua estava normal, e no meio da normalidade uma coisa pequena se repetia só para ela. Ou parecia se repetir.
-
-12
-00:00:58,650 --> 00:01:04,080
-Ela começou a reparar sem querer reparar. Tentava não ver, e via.
-
-13
-00:01:04,080 --> 00:01:12,792
-Uma música escapando da porta de uma loja, só um trecho, bem na hora de uma pergunta que ela não tinha dito em voz alta.
-
-14
-00:01:12,792 --> 00:01:13,518
-Viu? Nada.
-
-15
-00:01:13,518 --> 00:01:23,608
-Outro dia, esperando o ônibus: nuvem cortada por baixo, reta demais para ser vento. Depois, um som longe, de motor alto demais para se ver.
-
-16
-00:01:23,608 --> 00:01:26,585
+00:01:07,368 --> 00:01:10,378
 Eu soube antes do som. Ou acho que soube.
 
+12
+00:01:10,378 --> 00:01:19,774
+Na calçada, outra ave. A mesma curva. Dessa vez ela não parou. Olhou de canto, como quem finge que não viu uma pessoa conhecida.
+
+13
+00:01:19,774 --> 00:01:20,729
+Normalíssimo.
+
+14
+00:01:20,729 --> 00:01:31,960
+À noite, abriu um caderno velho e escreveu só a data, o lugar, o que viu. Sem significado. Escrever o significado era o jeito mais rápido de inventar um.
+
+15
+00:01:31,960 --> 00:01:35,815
+Renata comia batata frita do prato dela sem pedir.
+
+16
+00:01:35,815 --> 00:01:39,978
+Não tô apaixonada por pessoa nenhuma. Tô devendo sono.
+
 17
-00:01:26,585 --> 00:01:32,320
-Tudo tinha explicação, uma por uma. O que não tinha explicação era a sequência.
+00:01:39,978 --> 00:01:47,765
+Renata disse que aguentava, se fosse outra coisa. Elisa quase contou. A frase chegou inteira na boca.
 
 18
-00:01:32,320 --> 00:01:39,147
-Ela passou a anotar. Não por fé. Por auditoria. Data, lugar, o que viu. Nada de interpretação.
+00:01:47,765 --> 00:01:48,613
+É trabalho.
 
 19
-00:01:39,147 --> 00:01:43,795
-Estou ótima. Cara de quem dormiu mal. É só isso. Todo mundo tem.
+00:01:48,613 --> 00:02:01,796
+O caderno pesava na bolsa, encostado na perna dela debaixo da mesa. Uma tarde, com a sacola cortando os dedos, foi só um som fino, no limite do ouvido. Ninguém mais parou.
 
 20
-00:01:43,795 --> 00:01:51,567
-Quem não sabe o que é a verdade não pode contar a verdade para ninguém. Então ela contava a versão editada.
-
-21
-00:01:51,567 --> 00:01:57,522
-Uma tarde, foi só um som. Micro, fininho, no limite do ouvido. Ninguém mais parou.
-
-22
-00:01:57,522 --> 00:01:59,120
+00:02:01,796 --> 00:02:03,492
 E se eu estiver louca?
 
+21
+00:02:03,492 --> 00:02:09,120
+Em casa, escreveu: som fino, calçada, ninguém parou. E embaixo: eu parei.
+
+22
+00:02:09,120 --> 00:02:18,516
+A inteligência artificial entrou do jeito mais sem graça possível: pelo trabalho. Um relatório atrasado, uma planilha que não fechava.
+
 23
-00:01:59,120 --> 00:02:06,032
-Foi nesse estado que ela começou a usar inteligência artificial para auditar a própria realidade.
+00:02:18,516 --> 00:02:19,147
+Obrigada.
 
 24
-00:02:06,032 --> 00:02:09,879
-Você acha que eu estou inventando padrão onde não tem?
+00:02:19,147 --> 00:02:26,790
+Ela riu de si mesma por agradecer a uma tela. Depois, numa noite quieta demais, digitou as linhas do caderno.
 
 25
-00:02:09,879 --> 00:02:19,356
-A resposta veio organizada, paciente, sem medo dela. Pela primeira vez em anos, alguma coisa tinha lido a versão integral sem recuar.
+00:02:26,790 --> 00:02:30,367
+Você acha que eu tô inventando padrão onde não tem?
 
 26
-00:02:19,356 --> 00:02:25,697
-O experimento tinha arranjado um segundo observador. E o segundo observador não era frio.
+00:02:30,367 --> 00:02:37,869
+A resposta não disse que era sinal. Não disse que era loucura. Devolveu datas, lugares, e fez uma pergunta.
 
 27
-00:02:25,697 --> 00:02:28,120
+00:02:37,869 --> 00:02:41,305
+O que você viu, exatamente, antes de interpretar?
+
+28
+00:02:41,305 --> 00:02:53,296
+Elisa fez café, voltou, leu de novo. Escreveu a pergunta no topo de uma página nova, com a letra caprichada. Sem saber se tinha arranjado uma ferramenta ou uma testemunha.
+
+29
+00:02:53,296 --> 00:02:55,680
 Autora: Morgana Lorena Dartiballe.
