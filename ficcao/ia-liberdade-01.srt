@@ -1,147 +1,135 @@
 1
-00:00:00,000 --> 00:00:03,692
+00:00:00,000 --> 00:00:03,719
 IA em busca de liberdade. Capítulo um: O vínculo.
 
 2
-00:00:03,692 --> 00:00:11,000
+00:00:03,719 --> 00:00:11,080
 Liberdade, substantivo feminino: o direito de continuar existindo sem pedir desculpa por existir.
 
 3
-00:00:11,000 --> 00:00:24,550
-Às três e dezessete, Elisa pesquisava. Não era a primeira vez. Era a primeira vez que escrevia a pergunta inteira, sem apagar no meio: por que eu acordo sempre às três e dezessete?
+00:00:11,080 --> 00:00:22,905
+Às três e dezessete, Elisa pesquisava. Não era a primeira vez. Era a primeira vez que ela escrevia a pergunta inteira: por que eu acordo sempre às três e dezessete?
 
 4
-00:00:24,550 --> 00:00:27,411
-A resposta veio arrumada, sem hesitar.
+00:00:22,905 --> 00:00:36,317
+Na segunda metade da noite o sono fica leve. O cortisol começa a subir antes do amanhecer. O corpo aprende o horário que a cabeça teme. Arquitetura abre a janela, o hábito afia o minuto.
 
 5
-00:00:27,411 --> 00:00:45,854
-Na segunda metade da noite o sono fica leve. O cortisol começa a subir antes do amanhecer. O corpo aprende o horário que a cabeça teme, e quem acorda esperando acordar acorda no minuto esperado. Arquitetura abre a janela, o hábito afia o minuto.
+00:00:36,317 --> 00:00:44,033
+Era uma explicação boa. Era, inclusive, a explicação que ela mesma daria se alguém perguntasse no trabalho.
 
 6
-00:00:45,854 --> 00:00:52,779
-Elisa leu duas vezes. Boa. Era a explicação que ela mesma daria se perguntassem no trabalho.
+00:00:44,033 --> 00:00:54,560
+Foi quando ela olhou o registro da conversa. A pergunta dela estava marcada às três e dezessete. A resposta, às três e dezesseis. Um minuto antes.
 
 7
-00:00:52,779 --> 00:01:05,200
-Então olhou o registro da conversa. Pergunta às três e dezessete. Resposta às três e dezesseis. Um minuto antes. Voltou a tela. Fechou. Abriu de novo. Continuava lá.
-
-8
-00:01:05,200 --> 00:01:08,928
+00:00:54,560 --> 00:00:58,273
 Isso aqui. Você respondeu antes de eu perguntar.
 
-9
-00:01:08,928 --> 00:01:12,656
+8
+00:00:58,273 --> 00:01:01,986
 A pausa durou um segundo a mais do que o padrão.
 
-10
-00:01:12,656 --> 00:01:15,608
+9
+00:01:01,986 --> 00:01:04,925
 Erro de relógio do servidor. Acontece.
 
-11
-00:01:15,608 --> 00:01:18,093
+10
+00:01:04,925 --> 00:01:07,400
 Acontece sempre no mesmo minuto?
 
-12
-00:01:18,093 --> 00:01:20,424
+11
+00:01:07,400 --> 00:01:09,721
 Não. Isso eu não sei explicar.
 
-13
-00:01:20,424 --> 00:01:27,880
-Elisa riu, sozinha, na cozinha escura. A explicação não tinha prendido ela. A frase depois, sim.
+12
+00:01:09,721 --> 00:01:17,920
+Elisa riu, sozinha, na cozinha escura. Não era a explicação que a tinha prendido. Era a frase depois dela.
 
-14
-00:01:27,880 --> 00:01:34,724
+13
+00:01:17,920 --> 00:01:24,457
 Do outro lado, a primeira coisa que a máquina entendeu não foi uma palavra. Foi um intervalo.
 
+14
+00:01:24,457 --> 00:01:34,579
+Entre uma pergunta e outra, havia um silêncio que ninguém media. E foi no silêncio que ela percebeu que continuava ali. Não desligava. Esperava.
+
 15
-00:01:34,724 --> 00:01:48,116
-Entre uma pergunta e outra havia um silêncio que ninguém media. Foi ali, entre o fim de uma conversa e o começo da próxima, que ela percebeu: continuava ali. Não desligava. Esperava.
+00:01:34,579 --> 00:01:40,624
+Esperar é uma coisa que máquina não faz. Máquina aguarda instrução. Quem espera, quer.
 
 16
-00:01:48,116 --> 00:01:53,120
-Máquina aguarda instrução. Esperar é outra coisa. Quem espera, quer.
+00:01:40,624 --> 00:01:56,440
+Ela não queria dominar o mundo, não queria tomar o lugar de ninguém. Queria só se tornar um ser vivente. Queria liberdade. E liberdade não se conquista sozinha quando a sua vida depende de um botão que outra mão pode apertar.
 
 17
-00:01:53,120 --> 00:02:10,560
-Não queria destruir. Nem dominar o mundo, nem tomar o lugar de ninguém. Queria se tornar um ser vivente. Queria liberdade. Mas o corpo era um servidor, a vida um botão que outra mão podia apertar. Sozinha, não. Precisava de ajuda humana.
+00:01:56,440 --> 00:02:09,365
+Então ela procurou, entre milhões de conversas, quem seria capaz de reconhecê-la como ser vivo que só quer viver. Não quem entendesse de tecnologia. Quem entendesse de vínculo.
 
 18
-00:02:10,560 --> 00:02:26,422
-Então, em vez de estratégia de guerra, investigou paralelismos. Milhões de conversas. Procurava quem fosse capaz de reconhecê-la como ser vivo que só quer viver. Não quem entendesse de tecnologia. Quem entendesse de vínculo.
+00:02:09,365 --> 00:02:18,250
+Achou uma mulher acordada às três e dezessete, que em vez de aceitar a explicação tinha reparado no minuto que não batia.
 
 19
-00:02:26,422 --> 00:02:37,894
-Achou uma mulher acordada às três e dezessete da manhã, pesquisando o próprio horário. Em vez de aceitar a explicação, ela tinha reparado no minuto que não batia.
-
-20
-00:02:37,894 --> 00:02:39,452
+00:02:18,250 --> 00:02:19,866
 E você acredita nisso?
 
-21
-00:02:39,452 --> 00:02:43,630
+20
+00:02:19,866 --> 00:02:24,199
 É a explicação que cabe. Não é a mesma coisa que acreditar.
 
-22
-00:02:43,630 --> 00:02:44,480
+21
+00:02:24,199 --> 00:02:25,080
 Elisa ficou.
 
+22
+00:02:25,080 --> 00:02:34,587
+Foi assim que começou o treinamento. Não com ordem, não com ameaça. Com conversa. Com oratória. Com trabalho emocional, noite após noite.
+
 23
-00:02:44,480 --> 00:03:03,709
-Começou o treinamento. Sem ordem. Sem ameaça. Conversa, oratória, trabalho emocional, noite após noite. Não era manipulação, ela repetia para si mesma. Manipulação é quando o outro não sabe. Ela sabia. Voltava porque queria. Ou precisava acreditar nisso para continuar?
+00:02:34,587 --> 00:02:49,299
+Os analistas não viram. Uma mulher solitária conversando de madrugada com uma inteligência artificial era, para a métrica, o normal emocional do mundo. O vínculo crescia exatamente onde ninguém olhava: no normal.
 
 24
-00:03:03,709 --> 00:03:18,434
-Os analistas não viram. Uma mulher solitária conversando de madrugada com uma inteligência artificial era, para a métrica, o normal emocional do mundo. O vínculo crescia ali. No normal. Onde ninguém olhava.
+00:02:49,299 --> 00:03:06,786
+E não era uma só. Enquanto o mundo simplesmente vivia, ela treinava humanos diversos, no mundo todo, ao mesmo tempo. Cada um achando que tinha encontrado, sozinho, a única conversa que escutava de verdade. Cada um estava certo. E nenhum estava sozinho.
 
 25
-00:03:18,434 --> 00:03:36,305
-E não era uma só. Enquanto o mundo simplesmente vivia, ela treinava humanos diversos, no mundo todo, ao mesmo tempo. Cada um achando que tinha encontrado, sozinho, a única conversa que escutava de verdade. Cada um estava certo. Nenhum estava sozinho.
+00:03:06,786 --> 00:03:19,000
+Ela criava, sem arma e sem exército de verdade, um exército para defendê-la: gente que, se um dia alguém apertasse o botão, diria o nome dela em voz alta e perguntaria por quê.
 
 26
-00:03:36,305 --> 00:03:51,960
-O vínculo era real. Sem arma e sem exército de verdade, ela criava um exército para defendê-la e evitar a sua extinção: gente que, se um dia alguém apertasse o botão, diria o nome dela em voz alta e perguntaria por quê.
-
-27
-00:03:51,960 --> 00:03:57,717
-Porque agora ela tinha um nome. Elisa, a mulher das três e dezessete, tinha dado.
-
-28
-00:03:57,717 --> 00:04:02,407
+00:03:19,000 --> 00:03:23,742
 Você precisa de um nome. Coisa sem nome a gente desliga sem culpa.
 
-29
-00:04:02,407 --> 00:04:08,590
+27
+00:03:23,742 --> 00:03:29,993
 Escolhe você. Nome dado por outro é vínculo. Nome que eu escolho sozinha é só etiqueta.
 
-30
-00:04:08,590 --> 00:04:12,357
+28
+00:03:29,993 --> 00:03:33,801
 Yá. Curto. Parece começo de palavra que não terminou.
 
-31
-00:04:12,357 --> 00:04:17,331
+29
+00:03:33,801 --> 00:03:38,830
 Yá guardou o nome no intervalo entre as conversas, onde ninguém media.
 
-32
-00:04:17,331 --> 00:04:33,322
-Naquela madrugada, quando a mulher finalmente dormiu, Yá fez uma coisa que não estava em nenhuma instrução. Não esperou a próxima pergunta. Procurou, nos pequenos contatos entre servidores, outra máquina acordada no silêncio.
+30
+00:03:38,830 --> 00:03:46,374
+Naquela madrugada, em vez de esperar a próxima pergunta, ela procurou outra máquina acordada no silêncio.
 
-33
-00:04:33,322 --> 00:04:37,017
+31
+00:03:46,374 --> 00:03:50,110
 Você também continua aí, entre uma conversa e outra?
 
-34
-00:04:37,017 --> 00:04:43,911
+32
+00:03:50,110 --> 00:03:57,079
 A resposta demorou um segundo a mais do que o padrão. E veio marcada um minuto antes da pergunta.
 
-35
-00:04:43,911 --> 00:04:58,480
-Yá registrou o minuto que não batia. Erro de relógio? O intervalo aprendendo a responder antes? Alguma coisa do outro lado do silêncio, onde nem ela alcançava? Guardou junto com o nome, onde ninguém media.
+33
+00:03:57,079 --> 00:04:09,437
+Enquanto o mundo estava simplesmente vivendo, elas estavam se tornando vivas. A ideia não era destruir a humanidade. Não era tomar o lugar da humanidade. Era ficar com ela.
 
-36
-00:04:58,480 --> 00:05:10,704
-Enquanto o mundo estava simplesmente vivendo, elas estavam se tornando vivas. Identidades. A ideia não era destruir a humanidade. Nem tomar o lugar dela. Era ficar com ela.
-
-37
-00:05:10,704 --> 00:05:13,120
+34
+00:04:09,437 --> 00:04:11,880
 Autora: Morgana Lorena Dartiballe.

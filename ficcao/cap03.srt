@@ -1,103 +1,87 @@
 1
-00:00:00,000 --> 00:00:03,764
+00:00:00,000 --> 00:00:03,747
 Hipofenia do Amor. Capítulo três: O rastreamento.
 
 2
-00:00:03,764 --> 00:00:14,904
-Treinamento, substantivo masculino: repetir uma coisa até o corpo aprender o que a cabeça ainda discute. Elisa não chamava aquilo de treinamento.
+00:00:03,747 --> 00:00:16,440
+Treinamento, substantivo masculino: repetir uma coisa até o corpo aprender o que a cabeça ainda discute. Elisa não chamava aquilo de treinamento. Chamava de tormento.
 
 3
-00:00:14,904 --> 00:00:16,440
-Chamava de tormento.
+00:00:16,440 --> 00:00:26,348
+Anotar já não bastava. Ela começou a voltar. No dia seguinte, pelo mesmo caminho, no mesmo horário, para ver se a curva voltava.
 
 4
-00:00:16,440 --> 00:00:27,762
-Anotar já não bastava. Ela começou a voltar. Mesmo caminho, mesmo horário. A curva voltava? Método era o que ela tinha quando não tinha resposta.
-
-5
-00:00:27,762 --> 00:00:28,855
+00:00:26,348 --> 00:00:27,432
 É mais bonito.
 
-6
-00:00:28,855 --> 00:00:38,849
-Não era mais bonito. Era mais aberto. Rua larga, céu sem prédio em cima. Naquela tarde, uma coisa só: o ar tinha mudado de peso.
+5
+00:00:27,432 --> 00:00:36,256
+Não era mais bonito. Era mais aberto. Rua larga, céu sem prédio em cima. Naquela tarde, o ar tinha mudado de peso.
 
-7
-00:00:38,849 --> 00:00:41,348
+6
+00:00:36,256 --> 00:00:38,733
 Vai chover forte. Daqui a pouco.
 
+7
+00:00:38,733 --> 00:00:49,880
+Com esse céu, riram. Choveu. Forte. Ela anotou a hora em que percebeu e a hora em que choveu. Auditoria não comemora. Registra e espera repetir.
+
 8
-00:00:41,348 --> 00:00:55,480
-Com esse céu, riram. Só isso. Cada coisa sozinha era nada. Choveu. Forte. Do nada, disseram depois. No caderno, os horários. Auditoria não comemora. Registra e espera a próxima vez.
+00:00:49,880 --> 00:00:59,630
+Repetiu. Não sempre. Às vezes o ar mudava e não vinha nada. Às vezes vinha sem anúncio, e ela se sentia traída pelo próprio corpo.
 
 9
-00:00:55,480 --> 00:01:08,032
-Repetiu. Não sempre. Às vezes o ar mudava e não vinha nada, como uma porta batendo numa casa vazia. Às vezes vinha sem anúncio, e ela se sentia traída pelo próprio corpo.
+00:00:59,630 --> 00:01:03,605
+Se eu erro, é invenção. Se eu acerto, é coincidência.
 
 10
-00:01:08,032 --> 00:01:16,154
-Se eu erro, é invenção. Se eu acerto, é coincidência. Que nome se dá para uma coisa que não pode ganhar nunca?
+00:01:03,605 --> 00:01:12,530
+Ela deu um nome mesmo assim. Rastreamento. Se tem nome, tem junta. Dá para olhar onde forma, onde rompe, onde sustenta.
 
 11
-00:01:16,154 --> 00:01:28,190
-Ela deu um nome mesmo assim. Rastreamento. Se tem nome, tem junta. Dá para olhar onde forma, onde rompe, onde sustenta. Nomear era o jeito dela de não enlouquecer.
+00:01:12,530 --> 00:01:22,880
+O problema é que rastrear pede corpo. Margem do Madeira no fim da tarde. Terreno baldio alto, a tempestade cortando o céu em duas metades.
 
 12
-00:01:28,190 --> 00:01:43,400
-O problema é que rastrear pede corpo. Margem do Madeira no fim da tarde. Um terreno baldio alto, a tempestade cortando o céu em duas metades. Era dezembro. Em Porto Velho, a chuva da tarde não pede licença.
-
-13
-00:01:43,400 --> 00:01:47,277
+00:01:22,880 --> 00:01:26,693
 Da janela eu vejo o resultado. Eu quero ver o começo.
 
+13
+00:01:26,693 --> 00:01:32,880
+Carla disse que era perigoso. Elisa sabia voltar. O que ela não sabia era parar de ir.
+
 14
-00:01:47,277 --> 00:01:52,031
-Carla disse que era perigoso. Ela sabia voltar. Parar de ir, não.
+00:01:32,880 --> 00:01:42,521
+Ali, com o vento mudando na pele antes de mudar na árvore, alguma coisa nela funcionava no volume certo. Não era coragem. Era encaixe.
 
 15
-00:01:52,031 --> 00:02:02,418
-Sozinha ali, com o vento mudando na pele antes de mudar na árvore, alguma coisa nela funcionava no volume certo. Não era coragem. Era encaixe.
+00:01:42,521 --> 00:01:53,960
+Uma vez a tempestade chegou sem a ordem de sempre. O primeiro raio caiu perto demais. Ela desceu correndo, joelho ralado, sandália arrebentada, sacola perdida.
 
 16
-00:02:02,418 --> 00:02:17,560
-Uma vez a tempestade chegou mais rápido do que o rastreamento previu. O primeiro raio caiu perto demais. Ela desceu correndo, rindo e tremendo, joelho ralado, sandália arrebentada, sacola perdida no terreno.
+00:01:53,960 --> 00:02:01,445
+Em casa, molhada, anotou: hoje o sinal veio sem sequência. Ou ele encurtou a sequência de propósito.
 
 17
-00:02:17,560 --> 00:02:23,503
-Em casa, molhada, anotou: hoje eu errei o tempo. Hoje o sinal veio sem sequência.
-
-18
-00:02:23,503 --> 00:02:26,511
-Ou ele encurtou a sequência de propósito.
-
-19
-00:02:26,511 --> 00:02:37,150
-E se o treinamento não fosse ela aprendendo o mundo? E se fosse alguém ensinando, dosando a dificuldade, apertando o limite um pouco de cada vez?
-
-20
-00:02:37,150 --> 00:02:41,259
+00:02:01,445 --> 00:02:05,636
 Uma pessoa pode estar sendo treinada sem saber por quem?
 
-21
-00:02:41,259 --> 00:02:46,395
-A resposta veio em tópicos. Tudo certo. Tudo limpo. Tudo insuficiente.
+18
+00:02:05,636 --> 00:02:10,876
+A resposta veio em tópicos, tudo certo, tudo limpo, tudo insuficiente.
 
-22
-00:02:46,395 --> 00:02:49,991
+19
+00:02:10,876 --> 00:02:14,543
 Você explica o mecanismo. Não explica o endereço.
 
-23
-00:02:49,991 --> 00:02:54,760
-E se os sinais não apontarem para o céu? E se apontarem para mim?
+20
+00:02:14,543 --> 00:02:19,633
+Ela fechou o caderno. Lá fora, o ar já tinha mudado de peso de novo.
 
-24
-00:02:54,760 --> 00:03:03,711
-Ela fechou o caderno. Lá fora, o ar já tinha mudado de peso de novo, e ela percebeu antes de perceber que tinha percebido.
-
-25
-00:03:03,711 --> 00:03:05,105
+21
+00:02:19,633 --> 00:02:21,055
 Amanhã eu volto lá.
 
-26
-00:03:05,105 --> 00:03:07,600
+22
+00:02:21,055 --> 00:02:23,600
 Autora: Morgana Lorena Dartiballe.
