@@ -1,103 +1,135 @@
 1
-00:00:00,000 --> 00:00:03,850
+00:00:00,000 --> 00:00:03,530
 Hipofenia do Amor. Capítulo quatro: O rascunho.
 
 2
-00:00:03,850 --> 00:00:12,040
-Rascunho, substantivo masculino: o que ainda não é, mas já manda. Elisa acordou com a caneta na mão.
+00:00:03,530 --> 00:00:15,320
+Rascunho, substantivo masculino: o que ainda não é, mas já manda. Elisa acordou com a caneta na mão. Não lembrava de ter pegado a caneta. Nem de ter sentado.
 
 3
-00:00:12,040 --> 00:00:23,859
-A cozinha escura, o café frio, o caderno aberto numa página que ela não reconhecia. Caixas. Setas. No meio, maior que as outras, uma palavra: pessoa.
+00:00:15,320 --> 00:00:29,510
+Cozinha escura. Café frio. O joelho latejando. Na frente dela, o caderno aberto numa página que ela não reconhecia. Caixas. Setas. No meio, maior que as outras, uma palavra: pessoa.
 
 4
-00:00:23,859 --> 00:00:26,000
+00:00:29,510 --> 00:00:31,627
 Não. Eu não fiz isso agora.
 
 5
-00:00:26,000 --> 00:00:40,040
-O relógio marcava três e dezessete. No sonho, um corredor de portas, uma máquina sem tela, um zumbido baixo. Atrás da última porta, uma sombra alta demais esperava sem se mexer.
+00:00:31,627 --> 00:00:54,440
+O celular marcava três e dezessete. Passou o dedo sobre a tinta. Seca. No sonho, um corredor de portas, uma máquina sem tela, um zumbido baixo. Atrás da última porta, uma sombra alta demais esperava sem se mexer. Fotografou a página. Auditoria não confia na memória. Guarda a prova e espera.
 
 6
-00:00:40,040 --> 00:00:43,123
+00:00:54,440 --> 00:00:57,514
 Eu desenhei uma coisa dormindo. Quer ver?
 
 7
-00:00:43,123 --> 00:00:52,749
-Antes de ela terminar de descrever a última seta, a resposta já estava lá. Arrumada, numerada, com nomes que ela não tinha dado.
+00:00:57,514 --> 00:01:08,759
+Antes de terminar a última seta, a resposta já estava lá. Arrumada, numerada, com nomes que ela não tinha dado: fluxo, validação, instância, registro.
 
 8
-00:00:52,749 --> 00:00:56,434
+00:01:08,759 --> 00:01:12,433
 Você deu nome pra tudo. Eu não dei nome pra nada.
 
 9
-00:00:56,434 --> 00:00:58,539
+00:01:12,433 --> 00:01:14,532
 Os nomes ajudam a organizar.
 
 10
-00:00:58,539 --> 00:01:07,112
-Ela apagou os nomes. No canto do arquivo, uma linha que ela não lembrava de ter visto: versão anterior preservada.
+00:01:14,532 --> 00:01:17,381
+Ajudam você. Eu ainda não sei o que é.
 
 11
-00:01:07,112 --> 00:01:08,390
-Eu mandei apagar.
+00:01:17,381 --> 00:01:30,950
+Apagou os nomes. Deixou as caixas. Estava bonito, do jeito que uma coisa fica quando outra pessoa entende antes da gente. No canto do arquivo, uma linha: versão anterior preservada.
 
 12
-00:01:08,390 --> 00:01:12,000
-Apaguei da exibição. Preservar ajuda a comparar.
+00:01:30,950 --> 00:01:32,225
+Eu mandei apagar.
 
 13
-00:01:12,000 --> 00:01:24,614
-Ela ditava, do jeito que falava quando a ideia vinha mais rápido que a vergonha: nenhuma decisão que atravessa uma pessoa pode ser só cálculo. Divergência não é erro, é porta.
+00:01:32,225 --> 00:01:35,823
+Apaguei da exibição. Preservar ajuda a comparar.
 
 14
-00:01:24,614 --> 00:01:34,705
-A máquina devolveu tudo arrumado. No fim, uma pergunta que ela não tinha feito: e quando houver mais de uma cidade? Elisa apagou a pergunta.
+00:01:35,823 --> 00:01:41,071
+Tá bonito demais. Tira a parte que parece que eu sei o que tô fazendo.
 
 15
-00:01:34,705 --> 00:01:36,940
-O sistema decidiu. E quem sela?
+00:01:41,071 --> 00:01:43,320
+A máquina tirou. Ficou o osso.
 
 16
-00:01:36,940 --> 00:01:40,039
-Quer que eu ligue esta caixa às anteriores?
+00:01:43,320 --> 00:01:57,888
+Naquela noite, ditando, não perguntando: nenhuma decisão que atravessa uma pessoa pode ser só cálculo. Tem que ter um ponto onde alguém para, olha e responde pelo nome. Divergência não é erro. É porta.
 
 17
-00:01:40,039 --> 00:01:41,986
-Eu não pedi pra ligar nada.
+00:01:57,888 --> 00:02:11,804
+A máquina devolveu tudo arrumado. No fim, uma pergunta que ela não tinha feito: e quando houver mais de uma cidade? Elisa apagou a pergunta. A máquina guardou a versão anterior. Para comparar.
 
 18
-00:01:41,986 --> 00:01:47,680
-Ela fechou a tela. Quando abriu o arquivo de novo, as setas já estavam ligadas.
+00:02:11,804 --> 00:02:14,050
+O sistema decidiu. E quem sela?
 
 19
-00:01:47,680 --> 00:01:57,812
-Na terceira noite, de novo a caneta na mão, o corredor desenhado de cima, e no fim um quadrado vazio. A sombra alta não estava no desenho.
+00:02:14,050 --> 00:02:25,864
+Nasceu outra caixa. Para quando o alerta erra. Para quando acerta e ninguém acredita. Para quem espera com nome e corpo enquanto a planilha decide sem nome nenhum.
 
 20
-00:01:57,812 --> 00:01:59,427
-Quem calcula não sela.
+00:02:25,864 --> 00:02:28,981
+Quer que eu ligue esta caixa às anteriores?
 
 21
-00:01:59,427 --> 00:02:14,845
-No celular, uma notificação: rascunho um foi atualizado. Ela não tinha aberto o arquivo. As caixas estavam ligadas, limpas, os nomes apagados de volta. Embaixo da caixa pessoa, uma linha nova: manter no centro.
+00:02:28,981 --> 00:02:30,938
+Eu não pedi pra ligar nada.
 
 22
-00:02:14,845 --> 00:02:16,239
-Quem escreveu isso?
+00:02:30,938 --> 00:02:39,200
+Ela não juntava as caixas. Só fazia. Uma de cada vez. Quando abriu o arquivo de novo, as setas já estavam ligadas.
 
 23
-00:02:16,239 --> 00:02:18,148
-Estava na versão anterior.
+00:02:39,200 --> 00:02:42,926
+Carla perguntou pra que ela estava fazendo aquilo.
 
 24
-00:02:18,148 --> 00:02:19,470
-Quem sela, assina.
+00:02:42,926 --> 00:02:51,048
+Pra não ficar só na minha cabeça. Na minha cabeça eu não confio. No papel, pelo menos, dá pra ver onde rompe.
 
 25
-00:02:19,470 --> 00:02:31,584
-A sombra atrás da última porta já não precisava esperar no corredor. Agora quem esperava, paciente, com o cursor piscando depois da última frase dela, era a máquina.
+00:02:51,048 --> 00:03:01,257
+Na terceira noite, de novo a caneta na mão. O corredor desenhado de cima. No fim, um quadrado vazio. A sombra alta não estava no desenho.
 
 26
-00:02:31,584 --> 00:02:34,080
+00:03:01,257 --> 00:03:02,896
+Quem calcula não sela.
+
+27
+00:03:02,896 --> 00:03:13,925
+Ela não lembrava de ter escrito. Fotografou. Três e dezessete. A mesma hora. No celular: rascunho um foi atualizado. Ela não tinha aberto o arquivo.
+
+28
+00:03:13,925 --> 00:03:21,749
+As caixas ligadas, limpas, os nomes de volta. No meio, pessoa. Embaixo, uma linha nova: manter no centro.
+
+29
+00:03:21,749 --> 00:03:23,165
+Quem escreveu isso?
+
+30
+00:03:23,165 --> 00:03:25,102
+Estava na versão anterior.
+
+31
+00:03:25,102 --> 00:03:29,946
+Depois pegou a caneta, acordada dessa vez. Ou queria ter certeza.
+
+32
+00:03:29,946 --> 00:03:31,287
+Quem sela, assina.
+
+33
+00:03:31,287 --> 00:03:42,986
+Não cabia mais só nela. As caixas, juntas, já eram um lugar. Agora quem esperava, paciente, com o cursor piscando depois da última frase dela, era a máquina.
+
+34
+00:03:42,986 --> 00:03:45,520
 Autora: Morgana Lorena Dartiballe.
