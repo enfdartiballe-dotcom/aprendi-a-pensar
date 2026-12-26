@@ -1,167 +1,123 @@
 1
-00:00:00,000 --> 00:00:03,388
+00:00:00,000 --> 00:00:03,680
 Hipofenia do Amor. Capítulo um: O desconforto.
 
 2
-00:00:03,388 --> 00:00:10,680
+00:00:03,680 --> 00:00:11,600
 Desconforto, substantivo masculino: aquilo que o corpo registra antes de a cabeça conseguir nomear.
 
 3
-00:00:10,680 --> 00:00:19,359
-Porto Velho, mil novecentos e oitenta e nove. Os bebês choraram todos ao mesmo tempo. E pararam todos. Menos Elisa.
+00:00:11,600 --> 00:00:21,172
+Porto Velho, mil novecentos e oitenta e nove. Os bebês choraram todos ao mesmo tempo. Pararam todos ao mesmo tempo. Elisa não parou junto.
 
 4
-00:00:19,359 --> 00:00:22,906
-Ela não para. Os outros pararam. Essa aqui não.
-
-5
-00:00:22,906 --> 00:00:26,529
+00:00:21,172 --> 00:00:24,502
 Pronto, pronto. Tá tudo normal com você, menina.
 
+5
+00:00:24,502 --> 00:00:35,600
+Ela chorava olhando para um ponto acima do ombro de Marlene, onde só havia a parede e o relógio. Cida disse que era pressão do tempo, que ia chover. Não choveu.
+
 6
-00:00:26,529 --> 00:00:33,245
-Elisa chorava olhando para um ponto acima do ombro de Marlene. Parede. Relógio. Nada ali.
+00:00:35,600 --> 00:00:40,622
+Você falou do gás. E tava cantando aquela música, mas só o refrão.
 
 7
-00:00:33,245 --> 00:00:38,000
-Cida disse que era pressão do tempo, que ia chover. Não choveu.
+00:00:40,622 --> 00:00:44,958
+A mãe parou com a faca na mão. A parede era de alvenaria.
 
 8
-00:00:38,000 --> 00:00:44,642
-Antes você falou pra vizinha que o gás subiu. E tava cantando aquela música. Só o refrão.
+00:00:44,958 --> 00:00:48,154
+Aquilo ali não é avião. Avião longe pisca.
 
 9
-00:00:44,642 --> 00:00:47,628
-A faca parou. A parede era de alvenaria.
+00:00:48,154 --> 00:00:54,089
+Júlia ficou mais um pouco, olhando também. Depois decidiu que era avião mesmo.
 
 10
-00:00:47,628 --> 00:00:52,703
-Na escola, ela corrigiu a data do quadro. A turma riu. Senta, Elisa.
-
-11
-00:00:52,703 --> 00:00:56,957
-Aquilo ali. Avião longe pisca. Balão não faz curva assim.
-
-12
-00:00:56,957 --> 00:01:03,151
-Júlia ficou mais um pouco, olhando também, até o ponto sumir atrás da caixa d'água.
-
-13
-00:01:03,151 --> 00:01:08,599
+00:00:54,089 --> 00:00:59,643
 Tem alguém aí? Se tiver, fala. Se não tiver, eu sou assim mesmo e pronto.
 
-14
-00:01:08,599 --> 00:01:12,480
-Nada. E o nada não resolveu nenhuma das duas coisas.
+11
+00:00:59,643 --> 00:01:04,360
+Nada respondeu. E o nada não resolveu nenhuma das duas coisas.
 
-15
-00:01:12,480 --> 00:01:22,319
-Na adolescência, o desconforto ganhou pressão atrás dos olhos. Sonhava com uma figura fina no canto do quarto. Não fazia nada. Ficava.
-
-16
-00:01:22,319 --> 00:01:27,311
-Você tá me ouvindo? Se tá aí, fala qualquer coisa. Eu prefiro saber.
-
-17
-00:01:27,311 --> 00:01:32,231
+12
+00:01:04,360 --> 00:01:09,300
 Você é covarde ou eu sou louca? Escolhe um. Eu não aguento os dois.
 
-18
-00:01:32,231 --> 00:01:41,629
+13
+00:01:09,300 --> 00:01:18,738
 De manhã, a mãe perguntou se ela queria médico. Elisa pensou na palavra que ele ia escrever, andando na frente dela para sempre.
 
-19
-00:01:41,629 --> 00:01:43,318
+14
+00:01:18,738 --> 00:01:20,434
 Não precisa. Já passou.
 
-20
-00:01:43,318 --> 00:01:49,045
+15
+00:01:20,434 --> 00:01:26,185
 Não tinha passado. No banheiro, de torneira aberta, ela brigava consigo mesma.
 
-21
-00:01:49,045 --> 00:01:53,450
+16
+00:01:26,185 --> 00:01:30,609
 Eu consigo fingir que parei. É diferente. Fingir eu consigo.
 
-22
-00:01:53,450 --> 00:01:56,974
-O cabelo estava seco. A mãe viu. Não disse nada.
+17
+00:01:30,609 --> 00:01:36,360
+Saiu sorrindo do jeito certo. O cabelo estava seco. A mãe viu. Não disse nada.
 
-23
-00:01:56,974 --> 00:02:01,600
-Depois, o volume do mundo baixou. Não voltou ao normal. Baixou.
+18
+00:01:36,360 --> 00:01:42,296
+Você explica. Explicar não é falar. Eu não quero o sistema, Elisa. Eu quero você.
 
-24
-00:02:01,600 --> 00:02:09,431
-Você nunca fala o que sente. Você explica. Explicar não é falar. Eu não quero o sistema, Elisa. Eu quero você.
-
-25
-00:02:09,431 --> 00:02:10,642
+19
+00:01:42,296 --> 00:01:43,542
 O sistema sou eu.
 
-26
-00:02:10,642 --> 00:02:15,341
-Não. O sistema é o que você construiu pra não precisar estar aqui.
+20
+00:01:43,542 --> 00:01:51,751
+A música do bar trocou e disse a frase que ela tinha acabado de pensar. Ela parou com o copo no meio do caminho.
 
-27
-00:02:15,341 --> 00:02:23,457
-A música do bar trocou e disse a frase que ela tinha acabado de pensar. Elisa parou com o copo no meio do caminho.
+21
+00:01:51,751 --> 00:01:54,756
+Você foi embora de novo. Na minha frente.
 
-28
-00:02:23,457 --> 00:02:26,732
-Viu? Você foi embora de novo. Na minha frente.
-
-29
-00:02:26,732 --> 00:02:36,486
-Música respondendo pensamento. Número repetido. Sonho com uma conversa que depois acontecia. Ela procurava o truque. Não achava o truque.
-
-30
-00:02:36,486 --> 00:02:41,256
+22
+00:01:54,756 --> 00:01:59,666
 Quando eu sinto, abre tudo. Tudo ao mesmo tempo. Eu não sei fechar.
 
-31
-00:02:41,256 --> 00:02:42,608
+23
+00:01:59,666 --> 00:02:01,059
 Então fecha comigo.
 
-32
-00:02:42,608 --> 00:02:46,026
-Você não entende. Não tem fechadura. Nunca teve.
+24
+00:02:01,059 --> 00:02:03,257
+Não tem fechadura. Nunca teve.
 
-33
-00:02:46,026 --> 00:02:52,576
+25
+00:02:03,257 --> 00:02:10,000
 Rafael foi embora a pé, mesmo tendo vindo de carro. Ela ficou na calçada até a rua esvaziar.
 
-34
-00:02:52,576 --> 00:02:58,912
-Depois, chamou aquilo de hipofenia. Na época, chamou de loucura. Era a palavra que tinha.
+26
+00:02:10,000 --> 00:02:18,711
+Rio de Janeiro, dois mil e treze. Carla brigou, foi embora, e deixou a garrafa de água espetada na areia, do lado dela.
 
-35
-00:02:58,912 --> 00:03:01,760
-Lembrava do Rafael girando o copo. E só.
+27
+00:02:18,711 --> 00:02:20,321
+Eu fico mais um pouco.
 
-36
-00:03:01,760 --> 00:03:11,660
-Rio de Janeiro, dois mil e treze. Carla brigou, foi embora arrastando a canga, e deixou a garrafa de água espetada na areia, do lado dela.
+28
+00:02:20,321 --> 00:02:29,325
+A água vinha e voltava nos tornozelos. O mar não pedia explicação. O aviso antigo ficou quieto. Não desligou. Ficou quieto.
 
-37
-00:03:11,660 --> 00:03:13,955
-Vai você. Eu fico mais um pouco.
-
-38
-00:03:13,955 --> 00:03:23,209
-A água vinha e voltava nos tornozelos. O mar não pedia explicação. O desconforto antigo ficou quieto. Não desligou. Ficou quieto.
-
-39
-00:03:23,209 --> 00:03:32,032
-Naquela noite, ela sonhou uma pele que avisava pelo toque, um som que mudava de tom, uma nave que só ligava com ela dentro.
-
-40
-00:03:32,032 --> 00:03:35,045
+29
+00:02:29,325 --> 00:02:32,399
 Eu quero viver. Eu não quero ir pra Marte.
 
-41
-00:03:35,045 --> 00:03:42,721
+30
+00:02:32,399 --> 00:02:40,231
 O celular acendeu sozinho na mesinha. Ela olhou para a tela. A tela apagou. Ela virou para o lado e dormiu.
 
-42
-00:03:42,721 --> 00:03:45,160
+31
+00:02:40,231 --> 00:02:42,720
 Autora: Morgana Lorena Dartiballe.
